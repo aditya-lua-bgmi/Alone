@@ -1,4 +1,4 @@
---MODEED BY ALONE_OWNER1
+--MODEED BY NxTLvLKaran
 
 
 -- Per-match guard: allow re-init when the player controller changes (new match)
@@ -104,7 +104,7 @@ pcall(function()
     end
     if not _G._BYPASS_MSG_SHOWN then
         _G._BYPASS_MSG_SHOWN = true
-        ShowSuccessMessage("@ALONE_OWNER1", "✓ COMPLETE BYPASS ACTIVE\n✓ 100% Telemetry Killed\n✓ 8-LAYER ANTI-CHEAT BYPASSED\n✓ Play Safe | Enjoy")
+        ShowSuccessMessage("@NxTLvLKaran", "✓ COMPLETE BYPASS ACTIVE\n✓ 100% Telemetry Killed\n✓ 8-LAYER ANTI-CHEAT BYPASSED\n✓ Play Safe | Enjoy")
     end
 end)
 
@@ -1367,7 +1367,7 @@ local function ESPTick()
 
     if not crowded and HUD and currentPawn then
         HUD:AddDebugText(string.format("BOT : %d     PLAYER : %d", botCount, playerCount), currentPawn, 1, {X=0,Y=0,Z=155}, {X=0,Y=0,Z=155}, {R=255,G=255,B=0,A=255}, true, false, true, nil, 1.0, true)
-        HUD:AddDebugText("MOD BY @ALONE_OWNER1 PUBLIC", currentPawn, 1, {X=0,Y=0,Z=145}, {X=0,Y=0,Z=145}, {R=0,G=200,B=255,A=255}, true, false, true, nil, 1.0, true)
+        HUD:AddDebugText("MOD BY @NxTLvLKaran PUBLIC", currentPawn, 1, {X=0,Y=0,Z=145}, {X=0,Y=0,Z=145}, {R=0,G=200,B=255,A=255}, true, false, true, nil, 1.0, true)
     end
 end
 
@@ -1772,7 +1772,7 @@ pcall(function()
             local AliasMap = require("client.slua.umg.NewSetting.Item.AliasMap")
 
             local ModMenuStack = {
-                { UI = AliasMap.Title, Text = "ALONE_OWNER1 SETTINGS" },
+                { UI = AliasMap.Title, Text = "NxTLvLKaran SETTINGS" },
 
                 -- === FEATURES ===
                 {
@@ -1870,7 +1870,7 @@ pcall(function()
 
             SettingPageDefine.ModMenu = {
                 Key = "ModMenu",
-                loc = "ALONE_OWNER1 MENU",
+                loc = "NxTLvLKaran MENU",
                 UIKey = "Setting_Page_Privacy",
                 Category = {
                     {
